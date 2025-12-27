@@ -55,3 +55,29 @@ Project Organization
 --------
 
 <p><small>Project based on the <a target="_blank" href="https://drivendata.github.io/cookiecutter-data-science/">cookiecutter data science project template</a>. #cookiecutterdatascience</small></p>
+
+
+
+data-preprocessing-flats.ipynb --> flats.csv --->flats_cleaned.csv
+
+data-preprocessing-houses.ipynb -->houses.csv ---> houses_cleaned.csv
+
+merge-flats-and-house.ipynb --> flats_cleaned.csv add  houses_cleaned.csv --->>gurgaon_properties
+
+data-preprocessing-level-2.ipynb --->>> gurgaon_properties.csv --> gurgaon_properties_cleaned_v1.csv
+
+feature-engineering.ipynb ---> gurgaon_properties_cleaned_v1.csv ---> gurgaon_properties_cleaned_v2.csv'
+
+eda-univariate-analysis.ipynb ----> 'gurgaon_properties_cleaned_v2.csv' ----> 
+
+
+outlier-treatment.ipynb --->gurgaon_properties_cleaned_v2.csv --->gurgaon_properties_outlier_treated
+
+missing-value-imputation.ipynb 
+
+-->>gurgaon_properties_outlier_treated--->>gurgaon_properties_missing_value_imputation.csv
+
+feature-selection.ipynb -->>gurgaon_properties_missing_value_imputation.csv.-->>>>gurgaon_properties_post_feature_selection.csv
+
+
+model-selection.ipynb --->>gurgaon_properties_post_feature_selection_v2.csv-->>
